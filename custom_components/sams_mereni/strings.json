@@ -1,0 +1,29 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "SAMS měření",
+        "description": "Přihlašovací údaje do zákaznické zóny https://sams.enerooo.cloud",
+        "data": { "email": "E-mail", "password": "Heslo" }
+      },
+      "space": {
+        "title": "Vyberte byt",
+        "data": { "space_id": "Byt" }
+      },
+      "reauth_confirm": {
+        "title": "Nové heslo",
+        "description": "Přihlášení pro {email} selhalo. Zadejte aktuální heslo.",
+        "data": { "password": "Heslo" }
+      }
+    },
+    "error": {
+      "invalid_auth": "Chybný e-mail nebo heslo",
+      "cannot_connect": "Web SAMS není dostupný",
+      "no_spaces": "K účtu není přiřazen žádný byt"
+    },
+    "abort": {
+      "already_configured": "Tento byt je už nastavený",
+      "reauth_successful": "Heslo bylo aktualizováno"
+    }
+  }
+}
